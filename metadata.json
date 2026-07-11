@@ -1,0 +1,6 @@
+{
+  "name": "AstroSphere Pro",
+  "description": "Premium multi-system Astrology suite integrating Vedic, KP, and Western calculation systems with real-time dynamic charts and professional Gemini AI interpretations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
